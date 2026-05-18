@@ -6,5 +6,6 @@ public class GitTest {
         System.out.println("name = " + name);
         System.out.println("hello git!");
         System.out.println("hello git!");
+        System.out.println("checkout to hot-fix");
         }
 }
